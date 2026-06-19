@@ -1,0 +1,49 @@
+﻿{
+  "expo": {
+    "name": "totsy-app",
+    "slug": "totsy-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon-square.png",
+    "scheme": "totsyapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon-square.png",
+        "backgroundColor": "#F5F6FA"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.emirhangunen.totsyapp"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#F5F6FA"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d4c34f2c-18f4-4743-9ef3-a309e1a82bea"
+      }
+    }
+  }
+}
+
